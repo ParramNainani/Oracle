@@ -47,9 +47,9 @@ window.addEventListener('DOMContentLoaded', () => {
     gsap.to('.orb-2', { y: 10, x: -8, repeat: -1, yoyo: true, duration: 3.2, ease: 'sine.inOut' });
     gsap.to('.orb-3', { y: -6, x: 6, repeat: -1, yoyo: true, duration: 2.7, ease: 'sine.inOut' });
 
-    // Section reveals
-    $$('.section').forEach((sec) => {
-      const items = sec.matches('#agenda') ? $$('.timeline-item', sec).map(i => $('.card', i)) : Array.from(sec.children);
+    // Section reveals - only for non-agenda sections
+    $$('.section:not(#agenda)').forEach((sec) => {
+      const items = Array.from(sec.children);
       gsap.from(items, {
         scrollTrigger: {
           trigger: sec,
@@ -63,6 +63,27 @@ window.addEventListener('DOMContentLoaded', () => {
         ease: 'power2.out'
       });
     });
+
+    // Agenda timeline animation - only visible items (not hidden-item)
+    const agendaSection = $('#agenda');
+    if (agendaSection) {
+      const visibleCards = $$('.timeline-item:not(.hidden-item) .card', agendaSection);
+      gsap.fromTo(visibleCards, 
+        { y: 22, opacity: 0 },
+        {
+          scrollTrigger: {
+            trigger: agendaSection,
+            start: 'top 78%',
+            toggleActions: 'play none none none'
+          },
+          y: 0,
+          opacity: 1,
+          duration: 0.7,
+          stagger: 0.06,
+          ease: 'power2.out'
+        }
+      );
+    }
   }
 
   // Speaker grid reveal animation
