@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oracle Roundtable — Executive Discussion</title>
+  <meta name="description" content="Join an exclusive Oracle-sponsored roundtable. Hear from leaders, explore the agenda, and express your interest." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <div class="bg-scene" aria-hidden="true">
+    <div class="shape glow glow-1"></div>
+    <div class="shape glow glow-2"></div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Oracle Roundtable Home">
+        <span class="brand-mark"></span>
+        <span class="brand-text">Roundtable</span>
+        <span class="brand-sponsor">Sponsored by Oracle</span>
+      </a>
+      <nav class="nav">
+        <a href="#speakers" class="nav-link">Speakers</a>
+        <a href="#agenda" class="nav-link">Agenda</a>
+        <a href="#interest" class="nav-link cta">Express Interest</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="section hero" id="hero">
+      <div class="container hero-inner">
+        <div class="eyebrow">Executive Roundtable • Limited Seats</div>
+        <h1 class="headline">
+          Shaping What’s Next<span class="accent">.</span>
+        </h1>
+        <p class="subhead">
+          An invitation-only discussion on strategy, modernization, and data-driven impact — brought to you by our client, Oracle.
+        </p>
+        <div class="meta">
+          <div class="chip">Dec 10, 2025</div>
+          <div class="chip">Hybrid • In-person + Virtual</div>
+          <div class="chip chip-oracle">☁️ Powered by Oracle Cloud</div>
+        </div>
+        <div class="cta-row">
+          <a href="#interest" class="btn btn-primary">Request an Invite</a>
+          <a href="#agenda" class="btn btn-ghost">View Agenda</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+    </section>
+
+    <!-- Speakers -->
+    <section class="section" id="speakers">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured Speakers</h2>
+          <p class="section-subtitle">Meet the leaders guiding the conversation.</p>
+        </div>
+
+        <div class="speaker-grid" id="speaker-grid">
+          <!-- 1 -->
+          <article class="speaker-card" tabindex="0">
+            <div class="speaker-photo" style="--img:url('https://images.unsplash.com/photo-1544723795-3fb6469f5b39?q=80&w=600&auto=format&fit=crop');"></div>
+            <div class="speaker-info">
+              <h3>Ava Patel</h3>
+              <p>VP, Cloud Strategy</p>
+            </div>
+            <div class="speaker-extra" hidden>
+              <p class="bio">Ava leads cloud strategy programs with a focus on modernization and operational excellence — aligning technology decisions with measurable outcomes.</p>
+              <ul class="badges"><li>Cloud Transformation</li><li>Operating Models</li><li>FinOps</li></ul>
+            </div>
+          </article>
+          <!-- 2 -->
+          <article class="speaker-card" tabindex="0">
+            <div class="speaker-photo" style="--img:url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop');"></div>
+            <div class="speaker-info">
+              <h3>Liam Chen</h3>
+              <p>Head of Data Platforms</p>
+            </div>
+            <div class="speaker-extra" hidden>
+              <p class="bio">Liam designs large-scale data platforms that unlock value while keeping governance at the core with AI readiness.</p>
+              <ul class="badges"><li>Data Platforms</li><li>AI Readiness</li><li>Governance</li></ul>
+            </div>
+          </article>
+          <!-- 3 -->
+          <article class="speaker-card" tabindex="0">
+            <div class="speaker-photo" style="--img:url('https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=600&auto=format&fit=crop');"></div>
+            <div class="speaker-info">
+              <h3>Sophia Reyes</h3>
+              <p>CIO, Enterprise Systems</p>
+            </div>
+            <div class="speaker-extra" hidden>
+              <p class="bio">Sophia powers global operations at scale, sharing patterns for resilience, speed, and pragmatic modernization.</p>
+              <ul class="badges"><li>Resilience</li><li>Scale</li><li>Modernization</li></ul>
+            </div>
+          </article>
+          <!-- 4 -->
+          <article class="speaker-card" tabindex="0">
+            <div class="speaker-photo" style="--img:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=600&auto=format&fit=crop');"></div>
+            <div class="speaker-info">
+              <h3>Noah Kim</h3>
+              <p>Director, App Modernization</p>
+            </div>
+            <div class="speaker-extra" hidden>
+              <p class="bio">Noah accelerates app modernization initiatives with platform thinking and product-aligned teams.</p>
+              <ul class="badges"><li>App Modernization</li><li>Platforms</li><li>Team Topologies</li></ul>
+            </div>
+          </article>
+          <!-- 5 -->
+          <article class="speaker-card" tabindex="0">
+            <div class="speaker-photo" style="--img:url('https://images.unsplash.com/photo-1554151228-14d9def656e4?q=80&w=600&auto=format&fit=crop');"></div>
+            <div class="speaker-info">
+              <h3>Maya Singh</h3>
+              <p>Head of AI Programs</p>
+            </div>
+            <div class="speaker-extra" hidden>
+              <p class="bio">Maya leads AI programs from strategy to scaled delivery — responsibly.</p>
+              <ul class="badges"><li>GenAI</li><li>Responsible AI</li><li>ML Ops</li></ul>
+            </div>
+          </article>
+          <!-- 6 -->
+          <article class="speaker-card" tabindex="0">
+            <div class="speaker-photo" style="--img:url('https://images.unsplash.com/photo-1545996124-0501ebae84d0?q=80&w=600&auto=format&fit=crop');"></div>
+            <div class="speaker-info">
+              <h3>Ethan Brooks</h3>
+              <p>Chief Architect</p>
+            </div>
+            <div class="speaker-extra" hidden>
+              <p class="bio">Ethan drives architectural guardrails that enable autonomy with safety.</p>
+              <ul class="badges"><li>Reference Architectures</li><li>Platform APIs</li><li>Security</li></ul>
+            </div>
+          </article>
+          <!-- 7 -->
+          <article class="speaker-card" tabindex="0">
+            <div class="speaker-photo" style="--img:url('https://images.unsplash.com/photo-1548946526-f69e2424cf45?q=80&w=600&auto=format&fit=crop');"></div>
+            <div class="speaker-info">
+              <h3>Zara Ahmed</h3>
+              <p>VP, Data Governance</p>
+            </div>
+            <div class="speaker-extra" hidden>
+              <p class="bio">Zara establishes federated governance models that keep speed and trust in balance.</p>
+              <ul class="badges"><li>Governance</li><li>Data Products</li><li>Stewardship</li></ul>
+            </div>
+          </article>
+          <!-- 8 -->
+          <article class="speaker-card" tabindex="0">
+            <div class="speaker-photo" style="--img:url('https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=600&auto=format&fit=crop');"></div>
+            <div class="speaker-info">
+              <h3>Diego Martins</h3>
+              <p>Platform Engineering Lead</p>
+            </div>
+            <div class="speaker-extra" hidden>
+              <p class="bio">Diego scales developer platforms with golden paths, SRE, and product KPIs.</p>
+              <ul class="badges"><li>Platform Engineering</li><li>SRE</li><li>DX</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- In-page Speaker Detail View (populated by JS) -->
+        <div class="speaker-detail-view" id="speaker-detail-view" hidden></div>
+      </div>
+    </section>
+
+    <!-- Oracle Promotion Section -->
+    <section class="section oracle-promo" id="oracle">
+      <div class="container">
+        <div class="oracle-banner">
+          <div class="oracle-logo">ORACLE</div>
+          <div class="oracle-content">
+            <h2>Why Oracle Cloud Infrastructure?</h2>
+            <p>The world's leading enterprises trust Oracle to power their most critical workloads. Discover why.</p>
+            <div class="oracle-features">
+              <div class="oracle-feature">
+                <span class="feature-icon">⚡</span>
+                <div class="feature-text">
+                  <h4>2x Faster</h4>
+                  <p>Than other cloud providers for enterprise workloads</p>
+                </div>
+              </div>
+              <div class="oracle-feature">
+                <span class="feature-icon">💰</span>
+                <div class="feature-text">
+                  <h4>50% Lower Cost</h4>
+                  <p>Predictable pricing with no hidden egress fees</p>
+                </div>
+              </div>
+              <div class="oracle-feature">
+                <span class="feature-icon">🔒</span>
+                <div class="feature-text">
+                  <h4>Enterprise Security</h4>
+                  <p>Built-in security at every layer, always-free tier</p>
+                </div>
+              </div>
+              <div class="oracle-feature">
+                <span class="feature-icon">🤖</span>
+                <div class="feature-text">
+                  <h4>AI-Ready Infrastructure</h4>
+                  <p>NVIDIA GPU clusters & Oracle AI services included</p>
+                </div>
+              </div>
+            </div>
+            <div class="oracle-cta-row">
+              <a href="https://www.oracle.com/cloud/free/" target="_blank" class="btn btn-oracle">Try OCI Free →</a>
+              <a href="https://www.oracle.com/cloud/" target="_blank" class="btn btn-ghost">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Oracle Testimonial -->
+        <div class="oracle-testimonial">
+          <blockquote>
+            "Moving to Oracle Cloud Infrastructure reduced our compute costs by 47% while improving performance across all our mission-critical applications."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">👤</div>
+            <div class="author-info">
+              <strong>Fortune 500 CTO</strong>
+              <span>Global Financial Services</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agenda -->
+    <section class="section alt" id="agenda">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Your Day, Transformed</h2>
+          <p class="section-subtitle">A carefully curated journey from insight to action.</p>
+        </div>
+
+        <!-- Urgency Banner -->
+        <div class="agenda-urgency">
+          <span class="urgency-icon">🔥</span>
+          <h3>Only 25 Executive Seats Available</h3>
+          <p>Join industry pioneers shaping the future of enterprise technology. Don't miss your chance to be part of this exclusive conversation.</p>
+        </div>
+
+        <ol class="timeline" id="agenda-timeline">
+          <li class="timeline-item">
+            <div class="time">09:00</div>
+            <div class="card">
+              <h3><span class="card-icon">☕</span> Arrival + Executive Coffee</h3>
+              <p>Begin your day with curated conversations and connections. Meet fellow executives who share your vision for transformation.</p>
+              <div class="card-tags">
+                <span class="card-tag networking">Networking</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="time">09:30</div>
+            <div class="card">
+              <h3><span class="card-icon">🎯</span> Kickoff: Strategy to Impact</h3>
+              <p>Discover how leading organizations are turning bold strategies into measurable business outcomes. Real frameworks, real results.</p>
+              <div class="card-tags">
+                <span class="card-tag keynote">Keynote</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="time">10:15</div>
+            <div class="card">
+              <h3><span class="card-icon">📊</span> Roundtable I: Data Products That Drive Value</h3>
+              <p>Move beyond data lakes to data products. Learn architectural patterns that turn data into competitive advantage.</p>
+              <div class="card-tags">
+                <span class="card-tag interactive">Interactive</span>
+                <span class="card-tag keynote">Insights</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="time">11:15</div>
+            <div class="card">
+              <h3><span class="card-icon">☁️</span> Roundtable II: Cloud Operating Models</h3>
+              <p>Scale platforms without slowing teams. Practical patterns from organizations running at enterprise scale.</p>
+              <div class="card-tags">
+                <span class="card-tag interactive">Interactive</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="time">12:00</div>
+            <div class="card">
+              <h3><span class="card-icon">🍽️</span> Executive Lunch & Deep Dives</h3>
+              <p>Continue the conversation over a gourmet lunch. Table discussions on your most pressing challenges.</p>
+              <div class="card-tags">
+                <span class="card-tag networking">Networking</span>
+              </div>
+            </div>
+          </li>
+
+          <!-- Hidden items - revealed on "Show More" -->
+          <li class="timeline-item hidden-item">
+            <div class="time">13:00</div>
+            <div class="card">
+              <h3><span class="card-icon">🤖</span> Roundtable III: Applied AI at Scale</h3>
+              <p>From pilot purgatory to production. Responsible AI patterns that deliver real business value without the hype.</p>
+              <div class="card-tags">
+                <span class="card-tag interactive">Interactive</span>
+                <span class="card-tag workshop">Hands-on</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item hidden-item">
+            <div class="time">14:00</div>
+            <div class="card">
+              <h3><span class="card-icon">⚡</span> Workshop: Platform Engineering Mastery</h3>
+              <p>Build internal developer platforms that your teams actually love. Golden paths, self-service, and developer experience excellence.</p>
+              <div class="card-tags">
+                <span class="card-tag workshop">Workshop</span>
+                <span class="card-tag interactive">Hands-on</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item hidden-item">
+            <div class="time">15:00</div>
+            <div class="card">
+              <h3><span class="card-icon">🚀</span> Closing: Your 90-Day Action Plan</h3>
+              <p>Leave with a concrete roadmap. Personalized next steps, executive connections, and Oracle resources at your fingertips.</p>
+              <div class="card-tags">
+                <span class="card-tag keynote">Takeaways</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item hidden-item">
+            <div class="time">15:30</div>
+            <div class="card">
+              <h3><span class="card-icon">🥂</span> VIP Networking Reception</h3>
+              <p>Exclusive cocktail hour with speakers and fellow executives. Build relationships that last beyond today.</p>
+              <div class="card-tags">
+                <span class="card-tag networking">Exclusive</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Show More Toggle -->
+        <div class="timeline-toggle">
+          <button class="btn-show-more" id="toggle-agenda">
+            <span class="toggle-text">Show Full Agenda</span>
+            <span class="arrow">↓</span>
+          </button>
+        </div>
+
+        <!-- Stats -->
+        <div class="agenda-stats">
+          <div class="stat-card">
+            <div class="stat-number">8+</div>
+            <div class="stat-label">Expert Speakers</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">6</div>
+            <div class="stat-label">Hours of Content</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">∞</div>
+            <div class="stat-label">Networking Value</div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="agenda-cta">
+          <div class="cta-badge">🎁 Exclusive Oracle Benefits</div>
+          <h3>Ready to Shape What's Next?</h3>
+          <p>Attendees receive $500 Oracle Cloud credits, priority access to Oracle experts, and exclusive workshop materials.</p>
+          <a href="#interest" class="btn btn-primary">Reserve My Spot Now →</a>
+          <div class="oracle-perks">
+            <span class="perk">✓ $500 OCI Credits</span>
+            <span class="perk">✓ 1:1 Oracle Consultation</span>
+            <span class="perk">✓ Exclusive Resources</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Express Interest -->
+    <section class="section" id="interest">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Claim Your Seat</h2>
+          <p class="section-subtitle">25 spots. World-class conversations. Your next breakthrough.</p>
+        </div>
+
+        <form class="form" id="interest-form" novalidate>
+          <div class="form-grid">
+            <label class="field">
+              <span>Full Name</span>
+              <input type="text" name="name" required placeholder="Jane Doe" />
+              <small class="error" data-for="name"></small>
+            </label>
+            <label class="field">
+              <span>Work Email</span>
+              <input type="email" name="email" required placeholder="jane@company.com" />
+              <small class="error" data-for="email"></small>
+            </label>
+            <label class="field">
+              <span>Company</span>
+              <input type="text" name="company" required placeholder="Acme Corp" />
+              <small class="error" data-for="company"></small>
+            </label>
+            <label class="field">
+              <span>Role / Title</span>
+              <input type="text" name="role" required placeholder="VP, Technology" />
+              <small class="error" data-for="role"></small>
+            </label>
+            <label class="field span-2">
+              <span>Focus Areas</span>
+              <div class="choices">
+                <label><input type="checkbox" name="interests" value="Data" /> Data</label>
+                <label><input type="checkbox" name="interests" value="AI" /> AI</label>
+                <label><input type="checkbox" name="interests" value="Cloud" /> Cloud</label>
+                <label><input type="checkbox" name="interests" value="Apps" /> Apps</label>
+                <label><input type="checkbox" name="interests" value="Oracle" /> Oracle Cloud</label>
+              </div>
+            </label>
+            <label class="field span-2">
+              <span>Notes (optional)</span>
+              <textarea name="notes" rows="4" placeholder="Anything you’d like us to know…"></textarea>
+            </label>
+            <label class="checkbox span-2">
+              <input type="checkbox" name="consent" required /> I agree to be contacted regarding this event.
+              <small class="error" data-for="consent"></small>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">🚀 Submit My Application</button>
+            <p class="fineprint">We respect your privacy. No spam. Ever.</p>
+          </div>
+          <div class="form-success" role="status" aria-live="polite" hidden>
+            <div class="success-card">
+              <div class="check"></div>
+              <h3>Thanks — we’ve got your request!</h3>
+              <p>We’ll be in touch shortly with next steps.</p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>© <span id="year"></span> Roundtable. Proudly sponsored by</p>
+        <span class="footer-oracle">ORACLE</span>
+      </div>
+      <div class="footer-right">
+        <a href="https://www.oracle.com/cloud/" target="_blank" class="footer-link">Oracle Cloud</a>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
